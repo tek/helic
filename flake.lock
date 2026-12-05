@@ -5,11 +5,11 @@
         "nixpkgs": "nixpkgs"
       },
       "locked": {
-        "lastModified": 1775482950,
-        "narHash": "sha256-PNRdfh4AmFX49Ifjav3wkqhjQULLPI4ftyARNuwOwHw=",
+        "lastModified": 1791762271,
+        "narHash": "sha256-pM41cA4J70acmhlKHNbGt91f0el7Ig0vzFoG5d7i13o=",
         "ref": "refs/heads/main",
-        "rev": "6fa53a75e78663e54518badce6ba4a6aff62acea",
-        "revCount": 1122,
+        "rev": "2e682432682a96f976fb873e79df4e61557fccc8",
+        "revCount": 1149,
         "type": "git",
         "url": "https://git.tryp.io/tek/hix"
       },
